@@ -1,11 +1,11 @@
 module FlowAnalyzer
 
-go 1.24
+go 1.25.0
 
 require (
 	github.com/gorilla/websocket v1.5.1
 	github.com/orcaman/concurrent-map/v2 v2.0.1
-	golang.org/x/sys v0.31.0
+	golang.org/x/sys v0.45.0
 )
 
-require golang.org/x/net v0.38.0 // indirect
+require golang.org/x/net v0.55.0 // indirect
